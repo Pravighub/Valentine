@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine Love Form ❤️</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffe6ea;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      width: 360px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    h2 {
+      text-align: center;
+      color: #e6005c;
+    }
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 6px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 10px;
+      background: #e6005c;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .note {
+      text-align: center;
+      margin-top: 15px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Valentine Love Form ❤️</h2>
+
+    <form onsubmit="return showLove()">
+      <label>Your Name</label>
+      <input type="text" required>
+
+      <label>How much do you love me?</label>
+      <select required>
+        <option value="">Choose wisely 😄</option>
+        <option>More than anything</option>
+        <option>To the moon & back</option>
+        <option>Forever ♾️</option>
+      </select>
+
+      <label>Will you be my Valentine?</label>
+      <select required>
+        <option>Yes ❤️</option>
+        <option>Obviously yes 😍</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <p class="note">Submission guarantees hugs & kisses 💋</p>
+  </div>
+
+  <script>
+    function showLove() {
+      alert("Form submitted successfully ❤️\nHappy Valentine’s Day!");
+      return false;
+    }
+  </script>
+</body>
+</html>
